@@ -26,7 +26,7 @@ public class LoaiSP {
     //Theo moi 1 dong du lieu vao table Sanpham 
     public void InsertLoaiSP(int ma, String ten) throws SQLException {
         String sql =
-            "INSERT INTO laoisanpham (MaLoai, TenLoai) " +
+            "INSERT INTO loaisanpham (MaLoai, TenLoai) " +
             "VALUES (" + ma + ", '" + ten + "')";
 
         cn.UpdateData(sql);

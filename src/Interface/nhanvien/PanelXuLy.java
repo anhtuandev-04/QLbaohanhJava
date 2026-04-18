@@ -197,7 +197,7 @@ public class PanelXuLy extends JPanel {
     }
 
     // ========================================================================
-    // LOGIC XỬ LÝ (GIỮ NGUYÊN)
+    // LOGIC XỬ LÝ
     // ========================================================================
     
     public void taiDuLieuLenBang() {

@@ -61,7 +61,6 @@ public class NghiepVuBaoHanhBUS {
     // =========================================================
 
     public boolean taoPhieuMoi(PhieuBaoHanh pbh) {
-        // Có thể thêm logic kiểm tra dữ liệu đầu vào ở đây
         if (pbh.getLoiBaoCao() == null || pbh.getLoiBaoCao().isEmpty()) {
             return false; // Bắt buộc phải có mô tả lỗi
         }
